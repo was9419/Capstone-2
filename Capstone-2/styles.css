@@ -1,0 +1,23 @@
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+h1, h2 {
+  font-family: 'Crimson Text', serif;
+}
+
+body{
+    background-color: #000000;
+}
+
+.entry{ 
+    background-color:#CFFFE2;
+}
+
+.Footer{
+    background-color:#CFFFE2;
+}
+
+.middle{
+    background-color:#F6F6F6 ;
+}
